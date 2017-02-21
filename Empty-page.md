@@ -1,1 +1,1 @@
-This is an empty page with a link to the .
+This is an empty page with a link to the [home page](https://github.com/RustikTie/RPG-I/wiki).
